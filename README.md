@@ -15,6 +15,8 @@ The full walkthrough with all three charts is in [`nba_analysis.ipynb`](nba_anal
 ## Run it
 
 ```bash
+git clone https://github.com/rishikkolli/nba-web-scraping.git
+cd nba-web-scraping
 pip install -r requirements.txt
 jupyter notebook nba_analysis.ipynb
 ```
