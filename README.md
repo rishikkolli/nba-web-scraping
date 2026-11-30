@@ -49,7 +49,7 @@ scripts/build_notebook.py       regenerates the notebook
 
 ## Changes from the original 2023 version
 
-The first version was three overlapping notebooks plus Word documents that copied the same code. This version:
+This started in April 2023 as a hands-on Beautiful Soup workshop: participants learned to navigate HTML, extract data and store it in a structured format, using NBA stats as the example. The first version was three overlapping notebooks plus Word documents that copied the same code. This version:
 
 - merges them into one notebook backed by a small, tested `nba` package
 - removes the hard-coded team-abbreviation fixes scraped from a third-party site, and uses the 30 official Basketball-Reference team codes instead
